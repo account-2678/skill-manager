@@ -1,0 +1,2 @@
+# skill-manager
+用Rust写的，windows下一款管理你本地多个agent的skills和rules的小工具
